@@ -158,5 +158,5 @@ Zip the project directory and submit the ZIP file to Canvas.
 **Your program must compile and execute successfully. If the program fails to compile or crashes during execution, the submission will receive a grade of zero.**
 
 ## Deadline
-Sunday, November 29, 2026, at 11:59 PM PDT
+Sunday, December 6, 2026, at 11:59 PM PDT
 
